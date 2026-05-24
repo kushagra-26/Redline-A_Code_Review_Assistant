@@ -1,0 +1,35 @@
+[
+  {
+    "cell": null,
+    "code": "F841",
+    "end_location": {
+      "column": 10,
+      "row": 10
+    },
+    "filename": "app.py",
+    "fix": {
+      "applicability": "unsafe",
+      "edits": [
+        {
+          "content": "",
+          "end_location": {
+            "column": 1,
+            "row": 11
+          },
+          "location": {
+            "column": 1,
+            "row": 10
+          }
+        }
+      ],
+      "message": "Remove assignment to unused variable `result`"
+    },
+    "location": {
+      "column": 1,
+      "row": 10
+    },
+    "message": "Local variable `result` is assigned to but never used",
+    "noqa_row": 10,
+    "url": "https://docs.astral.sh/ruff/rules/unused-variable"
+  }
+]

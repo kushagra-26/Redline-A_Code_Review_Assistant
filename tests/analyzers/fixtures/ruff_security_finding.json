@@ -1,0 +1,19 @@
+[
+  {
+    "cell": null,
+    "code": "S105",
+    "end_location": {
+      "column": 35,
+      "row": 8
+    },
+    "filename": "config.py",
+    "fix": null,
+    "location": {
+      "column": 1,
+      "row": 8
+    },
+    "message": "Possible hardcoded password assigned to variable",
+    "noqa_row": 8,
+    "url": "https://docs.astral.sh/ruff/rules/hardcoded-password-string"
+  }
+]
