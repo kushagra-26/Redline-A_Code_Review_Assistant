@@ -1,0 +1,31 @@
+{
+  "version": "1.56.0",
+  "results": [
+    {
+      "check_id": "python.lang.correctness.useless-comparison",
+      "path": "app.py",
+      "start": {
+        "line": 5,
+        "col": 1,
+        "offset": 50
+      },
+      "end": {
+        "line": 5,
+        "col": 20,
+        "offset": 70
+      },
+      "extra": {
+        "message": "Short msg.",
+        "severity": "WARNING",
+        "metadata": {
+          "technology": ["python"],
+          "confidence": "MEDIUM"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": ["app.py"]
+  }
+}
