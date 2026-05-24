@@ -1,0 +1,32 @@
+{
+  "version": "1.56.0",
+  "results": [
+    {
+      "check_id": "python.lang.performance.inefficient-list-comprehension",
+      "path": "app.py",
+      "start": {
+        "line": 10,
+        "col": 1,
+        "offset": 100
+      },
+      "end": {
+        "line": 10,
+        "col": 50,
+        "offset": 150
+      },
+      "extra": {
+        "message": "This list comprehension can be replaced with a generator expression for better memory performance when used with functions like sum(), any(), or all().",
+        "severity": "WARNING",
+        "metadata": {
+          "category": "performance",
+          "technology": ["python"],
+          "confidence": "MEDIUM"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": ["app.py"]
+  }
+}

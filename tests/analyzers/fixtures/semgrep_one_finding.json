@@ -1,0 +1,33 @@
+{
+  "version": "1.56.0",
+  "results": [
+    {
+      "check_id": "python.lang.security.audit.dangerous-subprocess-use",
+      "path": "app.py",
+      "start": {
+        "line": 15,
+        "col": 5,
+        "offset": 210
+      },
+      "end": {
+        "line": 15,
+        "col": 45,
+        "offset": 250
+      },
+      "extra": {
+        "message": "Detected subprocess call with shell=True. This is dangerous because it allows shell injection attacks. Use subprocess.run with a list of arguments instead.",
+        "severity": "ERROR",
+        "metadata": {
+          "category": "security",
+          "technology": ["python"],
+          "confidence": "HIGH"
+        },
+        "fix": "subprocess.run(['ls', '-la'], check=True)"
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": ["app.py"]
+  }
+}

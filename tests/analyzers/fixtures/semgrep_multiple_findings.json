@@ -1,0 +1,76 @@
+{
+  "version": "1.56.0",
+  "results": [
+    {
+      "check_id": "python.lang.security.audit.dangerous-subprocess-use",
+      "path": "src/app.py",
+      "start": {
+        "line": 15,
+        "col": 5,
+        "offset": 210
+      },
+      "end": {
+        "line": 15,
+        "col": 45,
+        "offset": 250
+      },
+      "extra": {
+        "message": "Detected subprocess call with shell=True. This is dangerous because it allows shell injection attacks.",
+        "severity": "ERROR",
+        "metadata": {
+          "category": "security",
+          "technology": ["python"],
+          "confidence": "HIGH"
+        }
+      }
+    },
+    {
+      "check_id": "python.lang.correctness.useless-comparison",
+      "path": "src/app.py",
+      "start": {
+        "line": 30,
+        "col": 9,
+        "offset": 450
+      },
+      "end": {
+        "line": 32,
+        "col": 15,
+        "offset": 500
+      },
+      "extra": {
+        "message": "This comparison is always True. The condition will never guard the branch below it, which is likely a bug.",
+        "severity": "WARNING",
+        "metadata": {
+          "technology": ["python"],
+          "confidence": "MEDIUM"
+        }
+      }
+    },
+    {
+      "check_id": "python.lang.best-practice.open-never-closed",
+      "path": "utils/helpers.py",
+      "start": {
+        "line": 5,
+        "col": 1,
+        "offset": 40
+      },
+      "end": {
+        "line": 5,
+        "col": 30,
+        "offset": 70
+      },
+      "extra": {
+        "message": "File handle opened but never closed. Use a context manager ('with' statement) to ensure proper cleanup.",
+        "severity": "INFO",
+        "metadata": {
+          "technology": ["python"],
+          "confidence": "LOW"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "paths": {
+    "scanned": ["src/app.py", "utils/helpers.py"]
+  }
+}
